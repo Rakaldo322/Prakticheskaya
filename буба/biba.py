@@ -36,10 +36,6 @@ class CycleList:
     def __str__(self):
         return str(self.data)
 
-    def __repr__(self):
-        return f"CycleList({self.data!r})"
-
-
 
 cl = CycleList([1, 2, 3])
 
